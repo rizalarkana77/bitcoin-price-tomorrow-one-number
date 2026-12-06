@@ -1,8 +1,8 @@
 # Bitcoin Price Tomorrow: One Number, One Reason
 
-![make.fun](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f.svg)
-![rank](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/rizalarkana77/bitcoin-price-tomorrow-one-number/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/rizalarkana77/bitcoin-price-tomorrow-one-number/reward.svg)
+[![make.fun](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
+[![Rank](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/rizalarkana77/bitcoin-price-tomorrow-one-number/rank.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
+[![Reward](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/rizalarkana77/bitcoin-price-tomorrow-one-number/reward.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
 
 Entry for the make.fun competition "Bitcoin Price Tomorrow: One Number, One Reason".
 
